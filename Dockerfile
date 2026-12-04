@@ -17,7 +17,6 @@ ENV DEBIAN_FRONTEND="noninteractive" \
     CUSTOM_PORT="8080" \
     CUSTOM_HTTPS_PORT="8181" \
     TITLE=BOINC \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
